@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d1c">
+<title>JFFUNSTORE.ID — Robux Via USN</title>
+<style>
+:root{--bg:#080d1c;--panel:#111a2e;--panel2:#16233b;--cyan:#16d8f4;--blue:#246bff;--text:#f4f7ff;--muted:#9eabc4;--line:#273653;--green:#35d39a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#153b70 0,transparent 42%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+.wrap{width:min(1120px,92%);margin:auto}.top{padding:22px 0 12px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{width:min(330px,65vw);display:block}.badge{border:1px solid #24527a;color:#7deaff;background:#0b2034;padding:9px 13px;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:.08em}
+.hero{padding:42px 0 30px;text-align:center}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:.2em;font-weight:900}.hero h1{font-size:clamp(30px,5vw,54px);line-height:1.05;margin:12px 0;background:linear-gradient(100deg,#fff 20%,#19dafa 58%,#4280ff);color:transparent;background-clip:text}.hero p{color:var(--muted);margin:0}
+.layout{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;padding-bottom:50px}.card{background:linear-gradient(145deg,rgba(22,35,59,.96),rgba(13,21,38,.98));border:1px solid var(--line);border-radius:22px;padding:23px;box-shadow:0 18px 50px #0004}.card h2{font-size:19px;margin:0 0 6px}.sub{color:var(--muted);font-size:13px;margin:0 0 18px}.warning{padding:12px 14px;border-radius:12px;background:#302518;border:1px solid #765326;color:#ffd58a;font-size:13px;font-weight:750;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.pkg{cursor:pointer;text-align:left;color:var(--text);background:#0d172a;border:1px solid #2b3b59;border-radius:14px;padding:15px 13px;transition:.18s}.pkg:hover{transform:translateY(-2px);border-color:#24cdec}.pkg.active{border:1px solid var(--cyan);background:linear-gradient(145deg,#123a58,#10213d);box-shadow:0 0 0 2px #16d8f426}.amount{font-weight:900;font-size:20px}.unit{font-size:11px;color:#9fb3d4}.price{margin-top:8px;color:#63e8ff;font-size:14px;font-weight:850}
+label{display:block;font-size:13px;font-weight:750;margin:17px 0 8px}input,select{width:100%;background:#091326;border:1px solid #30415f;border-radius:12px;padding:13px 14px;color:white;font:inherit;outline:none}input:focus,select:focus{border-color:var(--cyan)}.hint{font-size:11px;color:var(--muted);margin-top:7px}
+.btn{width:100%;border:0;border-radius:13px;padding:14px 16px;font-weight:900;font-size:14px;cursor:pointer;color:#04111c;background:linear-gradient(100deg,#20e2ed,#3984ff);margin-top:19px}.btn:disabled{opacity:.45;cursor:not-allowed}.summary{background:#0b1528;border:1px solid #293b59;border-radius:15px;padding:16px;margin:16px 0}.row{display:flex;justify-content:space-between;gap:15px;padding:7px 0;color:var(--muted);font-size:13px}.row strong{color:white;text-align:right}.total{border-top:1px solid #293b59;margin-top:7px;padding-top:13px;font-size:16px}.total strong{color:#5ee7ff;font-size:20px}
+.qrbox{background:#fff;border-radius:16px;padding:10px;margin:15px auto;max-width:330px}.qrbox img{width:100%;display:block;border-radius:9px}.steps{padding-left:19px;color:#c3cee1;font-size:13px;line-height:1.8}.filebox{border:1px dashed #526787;border-radius:13px;padding:15px;background:#0b1528}.filebox input{padding:8px;border:0;background:transparent}.preview{max-width:100%;max-height:180px;border-radius:10px;margin-top:10px;display:none}.notice{font-size:12px;color:#aab8cf;line-height:1.65}.contact{display:grid;gap:10px;margin-top:14px}.contact a{display:flex;justify-content:space-between;align-items:center;text-decoration:none;color:#eafaff;background:#102a31;border:1px solid #1d665d;border-radius:12px;padding:13px;font-size:13px;font-weight:800}.contact small{color:#7ce8c0}.footer{border-top:1px solid #1d2a42;color:#74839f;text-align:center;padding:22px;font-size:12px}.hidden{display:none!important}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#102c31;border:1px solid #2c8c76;color:#c7fff0;padding:12px 18px;border-radius:12px;box-shadow:0 10px 35px #0008;z-index:5;font-size:13px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.top{align-items:flex-start}.badge{font-size:10px}.hero{padding-top:30px}}
+</style>
+</head>
+<body>
+<header class="wrap top">
+<img class="brand" src="assets/logo.webp" alt="JFFUNSTORE.ID">
+<div style="display:flex;align-items:center;gap:10px"><span class="badge">ROBUX STORE • VIA USN</span><button class="badge" id="adminOpen" style="cursor:pointer">ADMIN LOGIN</button></div>
+</header>
+<section class="wrap hero">
+<div class="eyebrow">FAST • SIMPLE • SECURE</div>
+<h1>TOP UP ROBUX<br>VIA USERNAME</h1>
+<p>Pilih nominal Robux, masukkan username, lalu selesaikan pembayaran QRIS.</p>
+</section>
+<main class="wrap layout">
+<section class="card">
+<h2>🛒 Pilih Paket Robux</h2><p class="sub">Klik nominal yang ingin kamu beli.</p>
+<div class="warning">ROBUX VIA USN — NO KIDS / SELECT / UNCHECK</div>
+<div class="grid" id="packages"></div>
+<label for="username">Username Roblox</label>
+<input id="username" type="text" maxlength="24" placeholder="Masukkan username Roblox" autocomplete="off">
+<div class="hint">Pastikan username benar sebelum melanjutkan pesanan.</div>
+<div class="summary">
+<div class="row"><span>Paket dipilih</span><strong id="sumPackage">Belum dipilih</strong></div>
+<div class="row"><span>Metode</span><strong>QRIS</strong></div>
+<div class="row total"><span>Total pembayaran</span><strong id="sumPrice">Rp0</strong></div>
+</div>
+<button class="btn" id="checkout" disabled>Lanjut ke Pembayaran →</button>
+</section>
+<section class="card" id="payment">
+<h2>💳 Pembayaran & Konfirmasi</h2><p class="sub">Selesaikan pembayaran sesuai nominal pesanan.</p>
+<div id="emptyState" class="notice">Pilih paket Robux dan isi username terlebih dahulu. Detail pembayaran akan muncul di sini.</div>
+<div id="paymentState" class="hidden">
+<div class="summary">
+<div class="row"><span>Order ID</span><strong id="orderId">-</strong></div>
+<div class="row"><span>Username</span><strong id="payUser">-</strong></div>
+<div class="row"><span>Robux</span><strong id="payRobux">-</strong></div>
+<div class="row total"><span>Bayar tepat</span><strong id="payPrice">-</strong></div>
+</div>
+<div class="qrbox"><img src="assets/qris.webp" alt="QRIS JFFUNSTORE"></div>
+<ol class="steps"><li>Buka aplikasi pembayaran yang mendukung QRIS.</li><li>Scan QRIS di atas dan bayar sesuai total.</li><li>Simpan bukti pembayaran.</li><li>Unggah bukti pembayaran di bawah ini.</li></ol>
+<label for="proof">Unggah bukti pembayaran</label>
+<div class="filebox"><input id="proof" type="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp"><div class="hint">Format JPG / PNG / WEBP • Maksimal 5 MB</div><img id="preview" class="preview" alt="Preview bukti pembayaran"></div>
+<button class="btn" id="sendOrder">Kirim Konfirmasi ke Admin via WhatsApp</button>
+<p class="notice">Setelah WhatsApp terbuka, kirim pesan pesanan dan lampirkan juga file bukti pembayaran secara manual di chat.</p>
+</div>
+</section>
+</main>
+<section class="wrap card" style="margin-bottom:34px">
+<h2>📞 Lapor Admin / Bantuan</h2><p class="sub">Jika sudah membayar atau ada kendala, hubungi admin melalui WhatsApp.</p>
+<div class="contact">
+<a href="https://wa.me/6285156049987" target="_blank" rel="noopener">Admin 1 <small>0851-5604-9987 ↗</small></a>
+<a href="https://wa.me/6288215416342" target="_blank" rel="noopener">Admin 2 <small>0882-1541-6342 ↗</small></a>
+</div>
+</section>
+<section class="wrap card hidden" id="adminPanel" style="margin-bottom:30px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+<div><h2>🛡️ Dashboard Admin</h2><p class="sub">Daftar pesanan yang tersimpan di browser/perangkat ini.</p></div>
+<button class="badge" id="adminLogout" style="cursor:pointer">KELUAR</button>
+</div>
+<div id="adminOrders" class="notice">Belum ada pesanan.</div>
+</section>
+<div id="adminModal" class="hidden" style="position:fixed;inset:0;background:#000b;z-index:10;display:flex;align-items:center;justify-content:center;padding:18px">
+<div class="card" style="width:min(390px,100%)">
+<h2>🔐 Login Admin</h2><p class="sub">Masukkan password dashboard.</p>
+<label for="adminPassword">Password Admin</label>
+<input id="adminPassword" type="password" inputmode="numeric" placeholder="Password">
+<button class="btn" id="adminLogin">MASUK DASHBOARD</button>
+<button class="badge" id="adminCancel" style="margin-top:12px;cursor:pointer">BATAL</button>
+</div></div>
+<footer class="footer">© 2026 JFFUNSTORE.ID • Robux Via USN</footer>
+<div id="toast" class="toast hidden"></div>
+<script>
+const packs=[10,50,100,200,300,400,500,600,700,800,900,1000];
+const prices={10:1500,50:7500,100:13000,200:26000,300:39000,400:52000,500:65000,600:78000,700:91000,800:104000,900:117000,1000:130000};
+const rupiah=n=>'Rp'+n.toLocaleString('id-ID');
+let selected=null, currentOrder=null, proofFile=null;
+const DB_NAME='jffunstore_orders_db', DB_STORE='orders';
+function openOrderDB(){return new Promise((resolve,reject)=>{const req=indexedDB.open(DB_NAME,1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains(DB_STORE))req.result.createObjectStore(DB_STORE,{keyPath:'id'})};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)})}
+async function saveOrder(order){const db=await openOrderDB();return new Promise((resolve,reject)=>{const tx=db.transaction(DB_STORE,'readwrite');tx.objectStore(DB_STORE).put(order);tx.oncomplete=()=>resolve();tx.onerror=()=>reject(tx.error)})}
+async function getOrders(){const db=await openOrderDB();return new Promise((resolve,reject)=>{const req=db.transaction(DB_STORE,'readonly').objectStore(DB_STORE).getAll();req.onsuccess=()=>resolve(req.result.sort((a,b)=>b.createdAt-a.createdAt));req.onerror=()=>reject(req.error)})}
+async function updateOrderStatus(id,status){const db=await openOrderDB();const tx=db.transaction(DB_STORE,'readwrite');const store=tx.objectStore(DB_STORE);const req=store.get(id);req.onsuccess=()=>{if(req.result){req.result.status=status;store.put(req.result)}};return new Promise((resolve,reject)=>{tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)})}
+
+const packages=document.getElementById('packages');
+packs.forEach(n=>{const b=document.createElement('button');b.type='button';b.className='pkg';b.innerHTML=`<div class="amount">${n.toLocaleString('id-ID')} R</div><div class="unit">ROBUX VIA USN</div><div class="price">${rupiah(prices[n])}</div>`;b.addEventListener('click',()=>selectPack(n));packages.appendChild(b)});
+function selectPack(n){selected=n;document.querySelectorAll('.pkg').forEach((el,i)=>el.classList.toggle('active',packs[i]===n));document.getElementById('sumPackage').textContent=n.toLocaleString('id-ID')+' Robux';document.getElementById('sumPrice').textContent=rupiah(prices[n]);validate()}
+function validate(){document.getElementById('checkout').disabled=!(selected&&document.getElementById('username').value.trim())}
+document.getElementById('username').addEventListener('input',validate);
+document.getElementById('checkout').addEventListener('click',()=>{
+ const username=document.getElementById('username').value.trim();
+ if(!selected||!username)return;
+ currentOrder={id:'JFF-'+Date.now().toString().slice(-8),username,robux:selected,price:prices[selected]};
+ document.getElementById('orderId').textContent=currentOrder.id;
+ document.getElementById('payUser').textContent=username;
+ document.getElementById('payRobux').textContent=selected.toLocaleString('id-ID')+' Robux';
+ document.getElementById('payPrice').textContent=rupiah(prices[selected]);
+ document.getElementById('emptyState').classList.add('hidden');
+ document.getElementById('paymentState').classList.remove('hidden');
+ document.getElementById('payment').scrollIntoView({behavior:'smooth',block:'start'});
+});
+document.getElementById('proof').addEventListener('change',e=>{
+ const f=e.target.files[0];proofFile=null;
+ const img=document.getElementById('preview');
+ if(!f){img.style.display='none';return}
+ const valid=['image/jpeg','image/png','image/webp'].includes(f.type);
+ if(!valid||f.size>5*1024*1024){e.target.value='';img.style.display='none';toast('File harus JPG, PNG, atau WEBP dan maksimal 5 MB.');return}
+ proofFile=f;img.src=URL.createObjectURL(f);img.style.display='block';
+});
+document.getElementById('sendOrder').addEventListener('click',()=>{
+ if(!currentOrder){toast('Pilih paket terlebih dahulu.');return}
+ if(!proofFile){toast('Silakan unggah bukti pembayaran terlebih dahulu.');return}
+ const order={...currentOrder,createdAt:Date.now(),status:'Menunggu verifikasi',proofName:proofFile.name,proofBlob:proofFile};
+ saveOrder(order).then(()=>toast('Pesanan tersimpan di dashboard pada perangkat ini.')).catch(()=>toast('Gagal menyimpan pesanan di perangkat ini.'));
+ const msg=`Halo Admin JFFUNSTORE.ID, saya sudah melakukan pembayaran.\\n\\nOrder ID: ${currentOrder.id}\\nUsername Roblox: ${currentOrder.username}\\nPaket: ${currentOrder.robux} Robux Via USN\\nTotal: ${rupiah(currentOrder.price)}\\nBukti pembayaran: ${proofFile.name}\\n\\nSaya lampirkan bukti pembayaran di chat ini. Mohon dicek dan diproses.`;
+ const url='https://wa.me/6285156049987?text='+encodeURIComponent(msg);
+ window.open(url,'_blank','noopener');
+ toast('WhatsApp terbuka. Jangan lupa lampirkan bukti pembayaran di chat.');
+});
+function toast(t){const el=document.getElementById('toast');el.textContent=t;el.classList.remove('hidden');setTimeout(()=>el.classList.add('hidden'),3500)}
+const modal=document.getElementById('adminModal'), panel=document.getElementById('adminPanel');
+document.getElementById('adminOpen').onclick=()=>{modal.classList.remove('hidden');document.getElementById('adminPassword').value='';document.getElementById('adminPassword').focus()};
+document.getElementById('adminCancel').onclick=()=>modal.classList.add('hidden');
+document.getElementById('adminLogin').onclick=()=>{
+ if(document.getElementById('adminPassword').value==='2468'){modal.classList.add('hidden');panel.classList.remove('hidden');renderAdmin();panel.scrollIntoView({behavior:'smooth'});}
+ else toast('Password admin salah.');
+};
+document.getElementById('adminPassword').addEventListener('keydown',e=>{if(e.key==='Enter')document.getElementById('adminLogin').click()});
+document.getElementById('adminLogout').onclick=()=>panel.classList.add('hidden');
+async function renderAdmin(){
+ const host=document.getElementById('adminOrders');
+ try{
+  const orders=await getOrders();
+  if(!orders.length){host.textContent='Belum ada pesanan masuk di perangkat ini.';return}
+  host.innerHTML='';
+  orders.forEach(o=>{
+   const card=document.createElement('div');card.className='summary';
+   const title=document.createElement('div');title.className='row';title.innerHTML='<strong>'+o.id+'</strong><strong>'+o.status+'</strong>';card.appendChild(title);
+   const details=document.createElement('div');details.className='notice';
+   details.textContent=`Username: ${o.username} • ${o.robux} Robux • ${rupiah(o.price)} • Bukti: ${o.proofName}`;
+   card.appendChild(details);
+   if(o.proofBlob){const img=document.createElement('img');img.src=URL.createObjectURL(o.proofBlob);img.style='display:block;max-width:220px;max-height:180px;border-radius:10px;margin-top:12px';img.alt='Bukti pembayaran';card.appendChild(img)}
+   const controls=document.createElement('div');controls.style='display:flex;gap:8px;flex-wrap:wrap;margin-top:12px';
+   const sel=document.createElement('select');['Menunggu verifikasi','Pembayaran valid','Sedang diproses','Selesai','Ditolak'].forEach(s=>{const op=document.createElement('option');op.value=s;op.textContent=s;if(s===o.status)op.selected=true;sel.appendChild(op)});
+   sel.onchange=async()=>{await updateOrderStatus(o.id,sel.value);renderAdmin()};
+   const wa=document.createElement('a');wa.href='https://wa.me/6285156049987?text='+encodeURIComponent(`Halo ${o.username}, update pesanan ${o.id}: ${o.status}.`);wa.target='_blank';wa.rel='noopener';wa.className='badge';wa.textContent='Chat Customer';
+   controls.append(sel,wa);card.appendChild(controls);host.appendChild(card);
+  });
+ }catch(e){host.textContent='Dashboard tidak dapat membaca penyimpanan lokal browser.'}
+}
+</script>
+</body></html>
